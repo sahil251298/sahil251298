@@ -9,3 +9,4 @@ Most of my production work lives in internal/private repositories:
 - **FAANG CV** *(private repo)*: Resume optimization web app built on **Supabase PostgreSQL**, FastAPI, Gemini API, and GCP (11 paying users)
 
 📫 [LinkedIn](https://www.linkedin.com/in/sahil-lakshminarasimhan-996b5510a/)
+
